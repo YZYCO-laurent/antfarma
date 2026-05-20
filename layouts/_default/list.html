@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h1 class="section-heading mb-4">{{ .Title }}</h1>
+    {{ with .Description }}<p class="section-subheading mb-12">{{ . }}</p>{{ end }}
+    {{ .Content }}
+    {{ if .Pages }}
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+      {{ range .Pages }}
+      <a href="{{ .Permalink }}" class="card group">
+        <h3 class="font-semibold text-slate-900 mb-2 group-hover:text-primary-600 transition-colors">{{ .Title }}</h3>
+        {{ with .Description }}<p class="text-sm text-slate-600">{{ . }}</p>{{ end }}
+        {{ with .Params.category }}<span class="label-caps text-primary-600 mt-3 inline-block">{{ . }}</span>{{ end }}
+      </a>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

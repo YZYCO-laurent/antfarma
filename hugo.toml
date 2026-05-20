@@ -1,0 +1,47 @@
+baseURL = "https://antfarma.health/"
+languageCode = "en"
+title = "Antfarma — Rapid Diagnostic Tests & Medical Devices"
+enableRobotsTXT = true
+enableEmoji = false
+
+[params]
+  description = "European supplier of CE-marked rapid diagnostic tests, medical devices, and private label solutions for healthcare professionals and distributors."
+  author = "Antfarma"
+  email = "info@antfarma.eu"
+  phone = "+370 646 716 83"
+  address = "Panerių g. 64, 01360 Vilnius, Lithuania"
+  tagline = "Your Trusted Partner in Rapid Diagnostics"
+
+[menu]
+  [[menu.main]]
+    name = "Products"
+    url = "/products/"
+    weight = 1
+  [[menu.main]]
+    name = "Private Label"
+    url = "/private-label/"
+    weight = 2
+  [[menu.main]]
+    name = "Partners"
+    url = "/partners/"
+    weight = 3
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 4
+  [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 5
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5

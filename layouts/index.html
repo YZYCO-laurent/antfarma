@@ -1,0 +1,187 @@
+{{ define "main" }}
+
+<!-- Hero Section -->
+<section class="relative bg-gradient-to-br from-slate-50 to-primary-50 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="label-caps text-primary-600 mb-3">Rapid Diagnostic Solutions</p>
+        <h1 class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
+          Your Trusted Partner in <span class="text-primary-600">Rapid Diagnostics</span>
+        </h1>
+        <p class="text-lg text-slate-600 mt-5 leading-relaxed">
+          CE-marked rapid diagnostic tests, medical devices, and private label solutions for pharmacies, laboratories, distributors, and healthcare institutions across Europe.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="/products/" class="btn-primary">Explore Products</a>
+          <button onclick="openInquiry()" class="btn-outline">Request a Quote</button>
+        </div>
+        <div class="flex items-center gap-6 mt-10 pt-8 border-t border-slate-200">
+          <div>
+            <p class="font-mono text-2xl font-bold text-slate-900">100+</p>
+            <p class="text-xs text-slate-500">B2B Clients</p>
+          </div>
+          <div class="w-px h-10 bg-slate-200"></div>
+          <div>
+            <p class="font-mono text-2xl font-bold text-slate-900">33</p>
+            <p class="text-xs text-slate-500">EU Countries</p>
+          </div>
+          <div class="w-px h-10 bg-slate-200"></div>
+          <div>
+            <p class="font-mono text-2xl font-bold text-slate-900">24h</p>
+            <p class="text-xs text-slate-500">Dispatch Time</p>
+          </div>
+        </div>
+      </div>
+      <div class="hidden md:block">
+        <div class="relative">
+          <div class="absolute -inset-4 bg-primary-100 rounded-2xl rotate-3"></div>
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&h=500&fit=crop" alt="Rapid diagnostic test being performed" class="relative rounded-xl shadow-lg w-full h-[420px] object-cover">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Product Categories -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14">
+      <h2 class="section-heading">Product Portfolio</h2>
+      <p class="section-subheading mx-auto">Comprehensive range of CE-marked diagnostic solutions for professional and consumer markets.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Professional Tests -->
+      <a href="/products/professional-tests/" class="card group">
+        <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+          <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Professional Diagnostic Tests</h3>
+        <p class="text-sm text-slate-600">29+ rapid tests for respiratory, infectious disease, gastrointestinal, and cardiac markers. For healthcare professionals.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          View catalogue <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Testera -->
+      <a href="/products/testera/" class="card group">
+        <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+          <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Testera Self-Tests</h3>
+        <p class="text-sm text-slate-600">Consumer-facing self-testing brand. Vitamin D, Ferritin, Lyme Disease, H.Pylori, FOB, Strep A, and more.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          View products <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Drug & Alcohol -->
+      <a href="/products/drug-alcohol-testing/" class="card group">
+        <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+          <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Drug &amp; Alcohol Testing</h3>
+        <p class="text-sm text-slate-600">Workplace and institutional testing solutions. Urine cups, saliva tests, surface trace detection, breathalyzers.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          View solutions <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Lab Equipment -->
+      <a href="/products/laboratory-equipment/" class="card group">
+        <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+          <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Laboratory Equipment</h3>
+        <p class="text-sm text-slate-600">Analyzers for rapid chemical tests, automatic chemistry analyzers, and centrifuges for clinical laboratories.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          View equipment <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Glucose Monitoring -->
+      <a href="/products/glucose-monitoring/" class="card group">
+        <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+          <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Glucose Monitoring</h3>
+        <p class="text-sm text-slate-600">Continuous glucose monitoring systems. Yuwell Anytime CT-3 with 14-day sensors, IP58 water resistance.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          Learn more <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <!-- Private Label -->
+      <a href="/private-label/" class="card group border-primary-200 bg-primary-50/30">
+        <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary-200 transition-colors">
+          <svg class="w-6 h-6 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Private Label / OEM</h3>
+        <p class="text-sm text-slate-600">Create your own branded diagnostic products. Full-service from product selection to packaging, registration, and delivery.</p>
+        <span class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          Learn about OEM <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14">
+      <h2 class="section-heading">Why Partner With Antfarma</h2>
+      <p class="section-subheading mx-auto">Direct manufacturer relationships, EU-compliant products, and logistics infrastructure built for B2B scale.</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="text-center">
+        <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-sm">
+          <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">CE / IVD Certified</h3>
+        <p class="text-sm text-slate-600">All products meet EU regulatory requirements with full documentation.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-sm">
+          <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">24h Dispatch</h3>
+        <p class="text-sm text-slate-600">In-stock items shipped within 24 hours from our Vilnius warehouses.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-sm">
+          <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Pan-European</h3>
+        <p class="text-sm text-slate-600">Distribution network covering 33 European countries via GIRP partners.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-sm">
+          <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900 mb-2">Competitive Pricing</h3>
+        <p class="text-sm text-slate-600">Direct from manufacturer pricing with flexible payment terms for B2B partners.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-slate-900 rounded-2xl p-10 md:p-16 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Partner With Us?</h2>
+      <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-8">Whether you need bulk diagnostic tests, private label solutions, or distribution partnership — we are here to help grow your business.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <button onclick="openInquiry()" class="btn-primary bg-primary-500 hover:bg-primary-400">
+          Get a Quote
+        </button>
+        <a href="/partners/" class="inline-flex items-center px-6 py-3 border-2 border-slate-600 text-white font-semibold text-sm rounded-md hover:border-slate-400 transition-colors">
+          Become a Partner
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ end }}

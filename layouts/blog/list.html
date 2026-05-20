@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-12">
+      <h1 class="section-heading">{{ .Title }}</h1>
+      <p class="section-subheading">{{ .Description }}</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {{ range .Pages.ByDate.Reverse }}
+      <article class="card group">
+        <div class="flex items-center gap-3 mb-3">
+          {{ with .Params.category }}
+          <span class="label-caps text-primary-600">{{ . }}</span>
+          {{ end }}
+          <span class="text-xs text-slate-400 font-mono">{{ .Date.Format "Jan 2006" }}</span>
+        </div>
+        <h2 class="font-semibold text-slate-900 mb-2 group-hover:text-primary-600 transition-colors">
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+        </h2>
+        <p class="text-sm text-slate-600 line-clamp-3">{{ .Description }}</p>
+        <a href="{{ .Permalink }}" class="inline-flex items-center text-sm text-primary-600 font-medium mt-4 group-hover:gap-2 transition-all">
+          Read more <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
