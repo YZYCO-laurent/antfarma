@@ -14,7 +14,7 @@ keywords: "workplace drug testing Europe"
 slug: "drug-testing-in-the-workplace-a-complete-european-guide"
 related:
   - "/blog/understanding-drug-test-panels-from-3-panel-to-14-panel-expl/"
-  - "/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and-/"
+  - "/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and/"
   - "/blog/vitamin-d-deficiency-symptoms-signs-and-why-testing-matters/"
 ---
 # Drug Testing in the Workplace: A Complete European Guide
@@ -146,5 +146,5 @@ Workplace drug testing in Europe is a sensitive and legally intricate subject. W
 ## Related Articles
 
 - [Understanding Drug Test Panels: From 3-Panel to 14-Panel Explained](/blog/understanding-drug-test-panels-from-3-panel-to-14-panel-expl/)
-- [Drug and Alcohol Prevention in Schools: Testing Programs and Education](/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and-/)
+- [Drug and Alcohol Prevention in Schools: Testing Programs and Education](/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and/)
 - [Vitamin D Deficiency: Symptoms Signs and Why Testing Matters](/blog/vitamin-d-deficiency-symptoms-signs-and-why-testing-matters/)

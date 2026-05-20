@@ -14,7 +14,7 @@ keywords: "home self testing kits"
 slug: "how-home-self-testing-kits-work-a-complete-beginner-s-guide"
 related:
   - "/blog/understanding-rapid-antigen-tests-vs-pcr-when-to-use-each/"
-  - "/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics-/"
+  - "/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics/"
   - "/blog/understanding-cardiac-troponin-tests-when-minutes-matter/"
 ---
 # How Home Self-Testing Kits Work: A Complete Beginner's Guide
@@ -186,5 +186,5 @@ Home self-testing kits offer a convenient and autonomous way for individuals to 
 ## Related Articles
 
 - [Understanding Rapid Antigen Tests vs PCR: When to Use Each](/blog/understanding-rapid-antigen-tests-vs-pcr-when-to-use-each/)
-- [The Science Behind Lateral Flow Tests: How Rapid Diagnostics Work](/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics-/)
+- [The Science Behind Lateral Flow Tests: How Rapid Diagnostics Work](/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics/)
 - [Understanding Cardiac Troponin Tests: When Minutes Matter](/blog/understanding-cardiac-troponin-tests-when-minutes-matter/)

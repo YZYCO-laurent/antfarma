@@ -13,7 +13,7 @@ tags:
 keywords: "drug test panels explained"
 slug: "understanding-drug-test-panels-from-3-panel-to-14-panel-expl"
 related:
-  - "/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and-/"
+  - "/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and/"
   - "/blog/drug-testing-in-the-workplace-a-complete-european-guide/"
   - "/blog/celiac-disease-and-gluten-sensitivity-testing-options-explai/"
 ---
@@ -140,6 +140,6 @@ Understanding drug test panels goes beyond simply knowing the number of drugs th
 
 ## Related Articles
 
-- [Drug and Alcohol Prevention in Schools: Testing Programs and Education](/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and-/)
+- [Drug and Alcohol Prevention in Schools: Testing Programs and Education](/blog/drug-and-alcohol-prevention-in-schools-testing-programs-and/)
 - [Drug Testing in the Workplace: A Complete European Guide](/blog/drug-testing-in-the-workplace-a-complete-european-guide/)
 - [Celiac Disease and Gluten Sensitivity: Testing Options Explained](/blog/celiac-disease-and-gluten-sensitivity-testing-options-explai/)

@@ -14,6 +14,14 @@
       {{ end }}
       <span class="text-slate-900">{{ .Title }}</span>
     </nav>
+    {{ else if eq .Section "blog" }}
+    <nav class="mb-8 text-sm text-slate-500">
+      <a href="/" class="hover:text-teal-600 transition-colors">Home</a>
+      <span class="mx-2">/</span>
+      <a href="/blog/" class="hover:text-teal-600 transition-colors">Blog</a>
+      <span class="mx-2">/</span>
+      <span class="text-slate-900 truncate">{{ .Title | truncate 50 }}</span>
+    </nav>
     {{ end }}
 
     {{ if and (eq .Section "products") .Params.image }}
@@ -50,18 +58,51 @@
       {{ .Content }}
     </div>
     {{ else }}
-    <!-- Standard page layout -->
-    <header class="mb-12 pb-8 border-b border-slate-200">
-      {{ with .Params.category }}<p class="text-sm font-semibold text-teal-600 uppercase tracking-wider mb-3">{{ . }}</p>{{ end }}
-      <h1 class="text-4xl font-bold text-slate-900 mb-4">{{ .Title }}</h1>
+    <!-- Blog / Standard page layout -->
+    <header class="mb-10 pb-8 border-b border-slate-200">
+      {{ with .Params.categories }}
+      <div class="flex items-center gap-3 mb-4">
+        {{ range . }}
+        <span class="text-sm font-semibold text-teal-600 uppercase tracking-wider">{{ . }}</span>
+        {{ end }}
+      </div>
+      {{ else }}
+        {{ with .Params.category }}<p class="text-sm font-semibold text-teal-600 uppercase tracking-wider mb-3">{{ . }}</p>{{ end }}
+      {{ end }}
+      <h1 class="text-4xl font-bold text-slate-900 mb-4 leading-tight">{{ .Title }}</h1>
       {{ with .Description }}<p class="text-lg text-slate-600">{{ . }}</p>{{ end }}
-      {{ if .Date }}
-      <time class="text-sm text-slate-400 mt-4 block font-mono">{{ .Date.Format "2 January 2006" }}</time>
+      <div class="flex items-center gap-4 mt-4">
+        {{ if .Date }}
+        <time class="text-sm text-slate-400 font-mono">{{ .Date.Format "2 January 2006" }}</time>
+        {{ end }}
+        {{ if eq .Section "blog" }}
+        <span class="text-sm text-slate-400">·</span>
+        <span class="text-sm text-slate-400">{{ .ReadingTime }} min read</span>
+        {{ end }}
+      </div>
+      {{ with .Params.tags }}
+      <div class="flex flex-wrap gap-2 mt-4">
+        {{ range first 5 . }}
+        <span class="text-xs px-2.5 py-1 bg-slate-100 border border-slate-200 rounded-full text-slate-600">{{ . }}</span>
+        {{ end }}
+      </div>
       {{ end }}
     </header>
+
+    <!-- Table of Contents for blog posts -->
+    {{ if and (eq .Section "blog") .TableOfContents }}
+    <aside class="mb-10 p-6 bg-slate-50 border border-slate-200 rounded-lg">
+      <h2 class="text-sm font-semibold text-slate-900 uppercase tracking-wider mb-3">Table of Contents</h2>
+      <nav class="toc text-sm text-slate-600">
+        {{ .TableOfContents }}
+      </nav>
+    </aside>
+    {{ end }}
+
     <div class="prose max-w-none">
       {{ .Content }}
     </div>
+
     {{ if eq .Section "products" }}
     <div class="mt-14 p-8 bg-teal-50 rounded-xl border border-teal-100">
       <h3 class="text-lg font-semibold text-slate-900 mb-2">Interested in this product?</h3>

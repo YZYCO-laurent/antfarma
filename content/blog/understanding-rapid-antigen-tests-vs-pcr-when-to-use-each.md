@@ -14,7 +14,7 @@ keywords: "rapid antigen test vs PCR"
 slug: "understanding-rapid-antigen-tests-vs-pcr-when-to-use-each"
 related:
   - "/blog/pregnancy-testing-how-they-work-and-when-to-test-for-accurat/"
-  - "/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics-/"
+  - "/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics/"
   - "/blog/h-pylori-infection-symptoms-risks-and-how-to-test-at-home/"
 ---
 # Understanding Rapid Antigen Tests vs PCR: When to Use Each
@@ -155,5 +155,5 @@ Navigating the landscape of diagnostic testing requires an understanding of the 
 ## Related Articles
 
 - [Pregnancy Testing: How They Work and When to Test for Accurate Results](/blog/pregnancy-testing-how-they-work-and-when-to-test-for-accurat/)
-- [The Science Behind Lateral Flow Tests: How Rapid Diagnostics Work](/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics-/)
+- [The Science Behind Lateral Flow Tests: How Rapid Diagnostics Work](/blog/the-science-behind-lateral-flow-tests-how-rapid-diagnostics/)
 - [H. pylori Infection: Symptoms Risks and How to Test at Home](/blog/h-pylori-infection-symptoms-risks-and-how-to-test-at-home/)
