@@ -1,6 +1,6 @@
 [build]
   publish = "public"
-  command = "hugo --gc --minify"
+  command = "npm install && npx tailwindcss -i ./assets/css/main.css -o ./static/css/style.css --minify && hugo --gc --minify"
 
 [build.environment]
   HUGO_VERSION = "0.139.0"
