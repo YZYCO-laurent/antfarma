@@ -1,0 +1,33 @@
+{{ define "main" }}
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-12">
+      <p class="text-sm font-semibold text-teal-600 uppercase tracking-wider mb-2">Product Category</p>
+      <h1 class="text-4xl font-bold text-slate-900 mb-4">{{ .Title }}</h1>
+      <p class="text-lg text-slate-600 max-w-3xl">{{ .Description }}</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      {{ range .Pages }}
+      <a href="{{ .RelPermalink }}" class="group block bg-white border border-slate-200 rounded-lg overflow-hidden hover:shadow-lg hover:border-teal-300 transition-all duration-200">
+        <div class="aspect-square bg-slate-50 p-4 flex items-center justify-center">
+          {{ with .Params.image }}
+          <img src="{{ . }}" alt="{{ $.Title }}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-200" />
+          {{ end }}
+        </div>
+        <div class="p-4 border-t border-slate-100">
+          <h3 class="font-semibold text-slate-900 text-sm leading-tight group-hover:text-teal-700 transition-colors">{{ .Title }}</h3>
+          {{ with .Params.use_type }}
+          <span class="inline-block mt-2 text-xs font-medium px-2 py-0.5 rounded-full bg-teal-50 text-teal-700">{{ . }}</span>
+          {{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+
+    {{ if eq (len .Pages) 0 }}
+    <p class="text-slate-500 text-center py-12">Products in this category are being added. Please check back soon or <a href="/contact/" class="text-teal-600 underline">contact us</a> for information.</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

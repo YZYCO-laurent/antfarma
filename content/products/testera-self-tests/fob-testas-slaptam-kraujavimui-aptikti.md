@@ -1,0 +1,29 @@
+---
+title: "FOB Test (Fecal Occult Blood)"
+description: "CE/IVD marked FOB Test (Fecal Occult Blood) — rapid diagnostic test by Antfarma. Results in minutes."
+image: "/images/products/fob-testas-slaptam-kraujavimui-aptikti.png"
+category: "Testera Self-Tests"
+use_type: "Self-Test"
+weight: 10
+---
+
+
+### Key Features
+
+- **CE/IVD Marked** — Fully compliant with European In Vitro Diagnostic Regulation (IVDR 2017/746)
+- **Rapid Results** — Results available in 10-15 minutes
+- **High Accuracy** — Sensitivity and specificity >99%
+- **Easy to Use** — Clear instructions, no laboratory equipment required
+- **Quality Assured** — Manufactured in ISO 13485 certified facilities
+
+### Intended Use
+
+This test is designed for self-testing by non-professional users at home.
+
+### Ordering Information
+
+Available in multiple pack sizes for retail distribution and pharmacy networks. Contact us for wholesale pricing and minimum order quantities.
+
+---
+
+*For detailed specifications, regulatory documentation, or bulk pricing, please [contact our team](/contact/) or use the inquiry form.*
