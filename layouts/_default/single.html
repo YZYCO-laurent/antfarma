@@ -1,21 +1,21 @@
 {{ define "main" }}
 <article class="py-16">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <header class="mb-10">
-      {{ with .Params.category }}<p class="label-caps text-primary-600 mb-2">{{ . }}</p>{{ end }}
+    <header class="mb-12 pb-8 border-b border-slate-200">
+      {{ with .Params.category }}<p class="label-caps text-primary-600 mb-3">{{ . }}</p>{{ end }}
       <h1 class="section-heading">{{ .Title }}</h1>
       {{ with .Description }}<p class="section-subheading">{{ . }}</p>{{ end }}
       {{ if .Date }}
-      <time class="text-sm text-slate-400 mt-3 block font-mono">{{ .Date.Format "2 January 2006" }}</time>
+      <time class="text-sm text-slate-400 mt-4 block font-mono">{{ .Date.Format "2 January 2006" }}</time>
       {{ end }}
     </header>
-    <div class="prose prose-slate prose-lg max-w-none prose-headings:font-bold prose-a:text-primary-600 prose-a:no-underline hover:prose-a:underline">
+    <div class="prose max-w-none">
       {{ .Content }}
     </div>
     {{ if eq .Section "products" }}
-    <div class="mt-12 p-6 bg-primary-50 rounded-xl border border-primary-100">
-      <h3 class="font-semibold text-slate-900 mb-2">Interested in this product?</h3>
-      <p class="text-sm text-slate-600 mb-4">Get pricing, technical specifications, and minimum order quantities.</p>
+    <div class="mt-14 p-8 bg-primary-50 rounded-xl border border-primary-100">
+      <h3 class="text-lg font-semibold text-slate-900 mb-2">Interested in this product?</h3>
+      <p class="text-sm text-slate-600 mb-5">Get pricing, technical specifications, and minimum order quantities.</p>
       <button onclick="openInquiry()" class="btn-primary">Request a Quote</button>
     </div>
     {{ end }}

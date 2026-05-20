@@ -33,4 +33,76 @@
   .label-caps {
     @apply text-xs font-semibold uppercase tracking-wider text-slate-500;
   }
+
+  /* Prose content styling for markdown pages */
+  .prose h2 {
+    @apply text-2xl font-bold text-slate-900 mt-12 mb-4 pb-3 border-b border-slate-200;
+  }
+  .prose h3 {
+    @apply text-xl font-semibold text-slate-800 mt-8 mb-3;
+  }
+  .prose h4 {
+    @apply text-lg font-semibold text-slate-700 mt-6 mb-2;
+  }
+  .prose p {
+    @apply text-base text-slate-600 leading-relaxed mb-4;
+  }
+  .prose ul, .prose ol {
+    @apply mb-6 pl-6;
+  }
+  .prose ul {
+    @apply list-disc;
+  }
+  .prose ol {
+    @apply list-decimal;
+  }
+  .prose li {
+    @apply text-slate-600 mb-2 leading-relaxed;
+  }
+  .prose strong {
+    @apply text-slate-900 font-semibold;
+  }
+  .prose em {
+    @apply text-slate-500 italic;
+  }
+  .prose a {
+    @apply text-primary-600 hover:text-primary-700 underline;
+  }
+  .prose hr {
+    @apply my-10 border-slate-200;
+  }
+  .prose blockquote {
+    @apply border-l-4 border-primary-300 pl-4 py-2 my-6 bg-primary-50 rounded-r-md;
+  }
+  .prose blockquote p {
+    @apply text-slate-700 italic;
+  }
+
+  /* Table styling */
+  .prose table {
+    @apply w-full my-6 text-sm border-collapse rounded-lg overflow-hidden;
+  }
+  .prose thead {
+    @apply bg-slate-50;
+  }
+  .prose thead th {
+    @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-slate-600 border-b-2 border-slate-200;
+  }
+  .prose tbody tr {
+    @apply border-b border-slate-100 hover:bg-slate-50 transition-colors;
+  }
+  .prose tbody tr:last-child {
+    @apply border-b-0;
+  }
+  .prose tbody td {
+    @apply px-4 py-3 text-slate-700;
+  }
+
+  /* Content sections spacing */
+  .prose > * + h2 {
+    @apply mt-14;
+  }
+  .prose > * + h3 {
+    @apply mt-10;
+  }
 }
