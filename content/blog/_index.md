@@ -1,4 +1,4 @@
 ---
 title: "Blog"
-description: "Industry insights, regulatory updates, and market analysis for healthcare professionals and diagnostic product distributors."
+description: "Expert guides on self-testing, health screening, disease prevention, and diagnostic technology. Evidence-based articles for healthcare professionals, distributors, and health-conscious individuals."
 ---
