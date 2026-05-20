@@ -26,13 +26,17 @@ enableEmoji = false
     url = "/partners/"
     weight = 3
   [[menu.main]]
+    name = "Why Us"
+    url = "/why-antfarma/"
+    weight = 4
+  [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 4
+    weight = 5
   [[menu.main]]
     name = "Blog"
     url = "/blog/"
-    weight = 5
+    weight = 6
 
 [markup]
   [markup.goldmark]
